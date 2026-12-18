@@ -12,9 +12,10 @@ Pour le voir : ouvrir `index.html` dans un navigateur, ou
 python3 -m http.server -d website 8000     # puis http://localhost:8000
 ```
 
-Les liens « README », « Tutoriel »… pointent vers les fichiers des
-sous-modules (`../NetHack_MapEditor/…`) : ils marchent depuis une copie
-complète du dépôt. Les liens « GitHub » marchent partout.
+En ligne : <https://nethack.hacktech.dev>
+
+Tous les liens vers la documentation des projets pointent vers GitHub :
+le site marche donc seul, sans le reste du dépôt.
 
 ## Captures (`captures/`)
 
